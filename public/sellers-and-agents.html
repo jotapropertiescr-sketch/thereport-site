@@ -39,9 +39,11 @@
   /* Monogram in the nav lockup. The anchor becomes the flex row so the
      logo and the wordmark are one click target, as the wordmark was. */
   .nav-brand a{display:flex; align-items:center; gap:12px;}
-  .nav-logo{height:34px; width:auto; display:block; flex:0 0 auto;}
+  .nav-logo{height:40px; width:auto; display:block; flex:0 0 auto;}
+  /* Name over parent company, matching the homepage lockup. */
+  .nav-wordmark{display:flex; flex-direction:column; align-items:flex-start; line-height:1.12;}
   .nav-brand a{color:inherit; text-decoration:none;}
-  .nav-brand .nav-wordmark span{font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--rust); font-weight:600; letter-spacing:0.05em; margin-left:8px;}
+  .nav-brand .nav-wordmark span{font-family:'IBM Plex Mono', monospace; font-size:10px; color:var(--rust); font-weight:600; letter-spacing:0.05em;}
   .nav-right{display:flex; align-items:center; gap:22px; white-space:nowrap;}
   .nav-right a{font-size:14.5px; color:var(--ink); text-decoration:none;}
   .nav-right a:hover{color:var(--rust);}
@@ -55,13 +57,10 @@
      alone was not enough. */
   @media (max-width:760px){
     .nav-right a:not(.nav-cta){display:none;}
-    /* The lockup plus the button will not fit on one line here, so the
-       parent-company mark stacks under the name instead of dropping. */
-    .nav-brand .nav-wordmark{display:flex; flex-direction:column; align-items:flex-start; line-height:1.1;}
-    .nav-brand .nav-wordmark span{margin-left:0; font-size:8.5px; letter-spacing:0.06em;}
+    .nav-brand .nav-wordmark span{font-size:9px; letter-spacing:0.06em;}
     .nav-brand{font-size:17px;}
     .nav-brand a{gap:9px;}
-    .nav-logo{height:30px;}
+    .nav-logo{height:34px;}
     .nav-cta{font-size:12px; padding:10px 14px;}
     .wrap{padding:0 20px;}
   }
