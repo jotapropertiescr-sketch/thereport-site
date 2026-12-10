@@ -101,10 +101,13 @@
      the serif and the mono line still sit on one baseline; the logo is
      centred against that block rather than joining the baseline row. */
   .nav-logo{
-    height:34px; width:auto; display:block; flex:0 0 auto;
+    height:40px; width:auto; display:block; flex:0 0 auto;
   }
+  /* Name over parent company, so the lockup is one block the monogram sits
+     against rather than a single long line. */
   .nav-wordmark{
-    display:flex; align-items:baseline; gap:8px;
+    display:flex; flex-direction:column; align-items:flex-start;
+    line-height:1.12;
   }
   .nav-brand span{
     font-family:'IBM Plex Mono', monospace;
@@ -654,15 +657,8 @@
     /* Seven links, a wordmark and a button are already tight here; the
        monogram takes its own width back so nothing collides before the
        phone menu takes over at 860. */
-    .nav-logo{height:30px;}
+    .nav-logo{height:36px;}
     .nav-brand{gap:10px;}
-    /* Seven links, the full lockup and the button do not fit below this
-       width. The menu button takes over here rather than at 860, so the
-       brand line stays whole at every width instead of being cut short. */
-    .nav-links{display:none;}
-    .nav-cta{display:none;}
-    .nav-toggle{display:flex;}
-    .mobile-menu.open{display:block;}
     /* Four footer columns get too narrow between the phone breakpoint and
        this one, which orphans the last word of the descriptor line. Two
        columns keep every line whole through the tablet range. */
@@ -691,8 +687,8 @@
     .nav .wrap{padding:0 18px;}
     .nav .wrap{height:60px;}
     .nav-brand{font-size:16px; white-space:nowrap; gap:9px;}
-    .nav-brand span{font-size:8.5px; letter-spacing:0.06em;}
-    .nav-logo{height:28px;}
+    .nav-brand span{font-size:9px; letter-spacing:0.06em;}
+    .nav-logo{height:34px;}
   }
 </style>
 <script type="application/ld+json">
